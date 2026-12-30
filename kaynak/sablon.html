@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gücün 48 Yasası</title>
+<meta name="description" content="Gücün 48 yasası: her yasa için gerçek tarihî hikâyeler, günlük hayattan örnekler ve uygulama önerileri.">
+<style>
+/*FONTLAR*/
+:root{color-scheme:light dark}
+:root,[data-renk=kobalt]{--ana:#1f3fd0;--ana2:#122a96;--koyu:#0c1646;--sicak:#ff5a3c;--parlak:#ffe14d;--zemin:light-dark(#fff,#090f2b);--yazi:light-dark(#0c1646,#eeeefb);--soluk:light-dark(#4a5482,#aab5e6);--acik:light-dark(#e6ebff,#121b47);--cizgi:light-dark(#0c1646,#4a5482);--vurgu:light-dark(#c92a14,#ff8a70);--bag:light-dark(#1f3fd0,#aab5e6);--onana:#d5ddff}
+[data-renk=bordo]{--ana:#8e1230;--ana2:#660a20;--koyu:#2b0510;--sicak:#ffb340;--parlak:#ffe3c2;--zemin:light-dark(#fff,#1b040b);--yazi:light-dark(#2b0510,#eeeefb);--soluk:light-dark(#7a4450,#e0a9b5);--acik:light-dark(#fbe9ec,#34101a);--cizgi:light-dark(#2b0510,#7a4450);--vurgu:light-dark(#b0173b,#ff8fa3);--bag:light-dark(#8e1230,#e0a9b5);--onana:#ffd5de}
+[data-renk=petrol]{--ana:#005f73;--ana2:#00434f;--koyu:#04252c;--sicak:#ff8f5c;--parlak:#ffe27a;--zemin:light-dark(#fff,#041a20);--yazi:light-dark(#04252c,#eeeefb);--soluk:light-dark(#3f646c,#9cc7d0);--acik:light-dark(#dff1f4,#0b3039);--cizgi:light-dark(#04252c,#3f646c);--vurgu:light-dark(#b3400f,#ffab82);--bag:light-dark(#005f73,#9cc7d0);--onana:#c9eef5}
+[data-renk=mor]{--ana:#5a2a9c;--ana2:#3f1a74;--koyu:#1d0b38;--sicak:#ffc23d;--parlak:#ffd9f0;--zemin:light-dark(#fff,#130626);--yazi:light-dark(#1d0b38,#eeeefb);--soluk:light-dark(#60507c,#c3b0e6);--acik:light-dark(#efe6fb,#2a1650);--cizgi:light-dark(#1d0b38,#60507c);--vurgu:light-dark(#a3195b,#ff9ccb);--bag:light-dark(#5a2a9c,#c3b0e6);--onana:#e4d6fb}
+[data-renk=toprak]{--ana:#9a3412;--ana2:#6f2209;--koyu:#2c0e04;--sicak:#ffcf3f;--parlak:#fff0c9;--zemin:light-dark(#fff,#1d0a04);--yazi:light-dark(#2c0e04,#eeeefb);--soluk:light-dark(#7b5140,#deb09c);--acik:light-dark(#fbeadf,#3a1a0e);--cizgi:light-dark(#2c0e04,#7b5140);--vurgu:light-dark(#9a3412,#ffa27a);--bag:light-dark(#9a3412,#deb09c);--onana:#ffdccb}
+[data-renk=zumrut]{--ana:#00694f;--ana2:#004a38;--koyu:#03251c;--sicak:#ffb1c8;--parlak:#ffe98a;--zemin:light-dark(#fff,#031a13);--yazi:light-dark(#03251c,#eeeefb);--soluk:light-dark(#3f6b5d,#9fd0c0);--acik:light-dark(#def3ec,#0a3328);--cizgi:light-dark(#03251c,#3f6b5d);--vurgu:light-dark(#b01e55,#ff9bbd);--bag:light-dark(#00694f,#9fd0c0);--onana:#c7f2e4}
+[data-renk=gul]{--ana:#b3124f;--ana2:#820a37;--koyu:#330416;--sicak:#6fe0d2;--parlak:#ffe86b;--zemin:light-dark(#fff,#1f030e);--yazi:light-dark(#330416,#eeeefb);--soluk:light-dark(#80465a,#eaacc2);--acik:light-dark(#fde6ee,#3f0a1f);--cizgi:light-dark(#330416,#80465a);--vurgu:light-dark(#b3124f,#ff8fb5);--bag:light-dark(#b3124f,#eaacc2);--onana:#ffd3e1}
+[data-renk=komur]{--ana:#2a2d34;--ana2:#1a1c21;--koyu:#101114;--sicak:#ffdd2d;--parlak:#ff6b4a;--zemin:light-dark(#fff,#0c0d0f);--yazi:light-dark(#101114,#eeeefb);--soluk:light-dark(#565a64,#b5b9c4);--acik:light-dark(#eeeef0,#25272d);--cizgi:light-dark(#101114,#565a64);--vurgu:light-dark(#b3261e,#ffd84d);--bag:light-dark(#2a2d34,#b5b9c4);--onana:#d9dbe1}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px;font-size:calc(17px*var(--olcek,1));-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--zemin);color:var(--yazi);font:1rem/1.68 Literata,Georgia,serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,blockquote{margin:0}
+h1,h2{font-family:"Bodoni Moda",Didot,"Bodoni MT",Georgia,serif;font-weight:700;line-height:1.06;text-wrap:balance;font-variation-settings:"opsz" 18}
+h1{font-size:clamp(2.45rem,5.4vw,4.3rem)}h1.uzun{font-size:clamp(2.1rem,4.2vw,3.4rem)}h2{font-size:clamp(1.85rem,3.6vw,2.9rem);margin-bottom:.6em}
+h3{font-size:1.16rem;line-height:1.35;font-weight:700}
+a{color:var(--bag);text-underline-offset:3px}svg{display:block;width:100%;height:auto}
+:focus-visible{outline:3px solid var(--sicak);outline-offset:3px;border-radius:2px}
+.bant{padding-block:clamp(36px,5vw,76px);padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
+.bant>*{max-width:1180px;margin-inline:auto}
+.ana{background:var(--ana);color:#fff;--yazi:#fff;--soluk:var(--onana);--vurgu:var(--parlak);--cizgi:#ffffff8c;--bag:#fff;--acik:#ffffff1c}.ana a{color:#fff}
+.sicak{background:var(--sicak);color:var(--koyu);--yazi:var(--koyu);--soluk:var(--koyu);--vurgu:var(--koyu);--cizgi:var(--koyu);--bag:var(--koyu);--acik:#ffffff4d}.acik{background:var(--acik)}
+.ust{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;padding:6px max(5vw,18px,(100vw - 1195px)/2);background:var(--koyu);color:#fff}
+.ust b{font:700 1.15rem/1.2 "Bodoni Moda",Georgia,serif;margin-right:auto;white-space:nowrap}
+button{font:inherit;font-size:.92rem;color:inherit;background:none;border:0;min-height:44px;min-width:44px;padding:0 12px;cursor:pointer;border-radius:4px;white-space:nowrap}
+.ust button:hover{background:#ffffff24}.ust .dolu{background:#fff;color:var(--koyu)}.ust .dolu:hover{background:var(--parlak)}
+.kapak{padding-block:0;padding-right:0}.kapak-ic{max-width:none;padding-left:max(0px,(100vw - 1195px)/2 - 5vw);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,3vw,48px)}
+.sahne{position:relative;overflow:hidden}.sahne svg{position:absolute;inset:0;height:100%;overflow:visible}
+.kapak-yazi{padding-block:clamp(32px,5vw,72px);align-self:center}.sira{font-size:1.1rem;margin-bottom:.7em;color:var(--onana)}
+.giris{font-size:1.18rem;line-height:1.55;margin-top:1em;max-width:34em}
+.ayar{margin-top:1.8rem;max-width:30rem}.ayar label{font-weight:700}
+input[type=range]{appearance:none;width:100%;height:44px;margin:0;background:none;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--koyu),#fff 50%,var(--parlak))}
+input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--koyu),#fff 50%,var(--parlak))}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:30px;height:30px;margin-top:-11px;border-radius:50%;background:var(--sicak);border:4px solid #fff}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:var(--sicak);border:4px solid #fff}
+.secim{display:flex;flex-wrap:wrap;gap:8px;margin-top:.7rem}.secim button{border:2px solid #fff;border-radius:22px;padding:0 16px}.secim button[aria-pressed=true]{background:#fff;color:var(--koyu);font-weight:700}
+.uclar{display:flex;justify-content:space-between;font-size:.88rem;color:var(--onana);margin-top:-4px}
+.durum{margin-top:.9rem;min-height:5.1em}.durum b{display:block;font-size:1.2rem}
+.scroll{overflow-x:auto}.bolumler{display:flex;gap:0;padding:4px max(5vw - 8px,10px,(100vw - 1195px)/2 - 8px);position:sticky;top:56px;z-index:4;background:var(--zemin);border-bottom:1px solid var(--cizgi);scrollbar-width:thin}
+.bolumler a{flex:none;padding:9px 8px;font-size:.88rem;color:var(--yazi);text-decoration:none;border-radius:4px}.bolumler a:hover,.bolumler a[aria-current]{background:var(--acik)}.bolumler a[aria-current]{font-weight:700}
+.iki{display:grid;grid-template-columns:minmax(0,40rem) minmax(0,19rem);justify-content:space-between;gap:clamp(32px,6vw,96px);align-items:start}
+.metin>p,.metin>blockquote,.metin>.not{margin-bottom:1.15em}.metin>h3{margin:1.9em 0 .55em;font-size:1.32rem}.metin>:last-child{margin-bottom:0}
+.buyuk{font-size:1.24rem;line-height:1.55}
+.yan{font-size:.94rem;line-height:1.55;border-top:3px solid var(--yazi);padding-top:1rem}
+.yan h3{margin-bottom:.6rem}.yan *+h3{margin-top:1.8rem}.yan ul{padding-left:1.1em}.yan li+li{margin-top:.45em}.yan p+dl{margin-top:1em}.yan ul+p{margin-top:1em;color:var(--soluk)}
+dt{font-weight:700;margin-top:.8em}dt:first-child{margin-top:0}dd{color:var(--soluk)}
+.zaman{list-style:none;padding:0}.zaman li{position:relative;padding:0 0 1em 1.5em}.zaman li::before{content:"";position:absolute;left:0;top:.42em;width:11px;height:11px;border-radius:50%;background:var(--vurgu)}
+.zaman li:not(:last-child)::after{content:"";position:absolute;left:5px;top:1.25em;bottom:-.3em;width:1px;background:var(--cizgi)}.zaman b{display:block}
+blockquote{padding:.5em 0 .5em 1.4em;font-size:1.28rem;line-height:1.5;font-style:italic;position:relative}
+blockquote::before{content:"“";position:absolute;left:-.04em;top:.02em;font:700 3rem/1 "Bodoni Moda",Georgia,serif;color:var(--vurgu)}
+blockquote footer{font-size:.88rem;font-style:normal;color:var(--soluk);margin-top:.5em}
+.not{background:var(--acik);padding:1.2em 1.4em}.not p+p{margin-top:.8em}
+.acilis-ic{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end}.acilis{padding-bottom:0;padding-top:clamp(36px,4.5vw,64px)}.acilis-ic>div{padding-bottom:clamp(32px,4.5vw,64px)}.acilis h2{margin-bottom:0}.yer{color:var(--onana);margin-bottom:.8em}
+.cift,.kapanis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,80px)}.giris+.cift,.alt+.cift{margin-top:2.2rem}.cift svg{width:190px;margin-bottom:1rem}.cift h3{font-size:1.32rem;margin-bottom:.6em}.cift p{margin-bottom:1em}.cift blockquote{margin-bottom:1em;font-size:1.14rem}.cift blockquote p{margin:0}.ders{font-weight:700;color:var(--vurgu)}
+.uclu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}.uclu h3,.dortlu h3{margin-bottom:.5em}.uclu p+p{margin-top:.8em}
+.alt{max-width:46em;color:var(--soluk)}
+.nasihat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:clamp(24px,4vw,56px)}.nasihat blockquote{margin-bottom:.8em}
+.olaylar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,5vw,80px);margin-top:1.4rem}.olay{border-top:1px solid var(--cizgi);padding:1.4rem 0 2rem;display:grid;grid-template-rows:auto 1fr auto}.olay h3{margin-bottom:.5em}
+.iyisi{margin-top:1em;background:var(--acik);padding:.9em 1.1em}.iyisi b{display:block;color:var(--vurgu)}
+table{width:100%;border-collapse:collapse;margin-bottom:1.6rem}th,td{text-align:left;vertical-align:top;padding:.85em 1.2em .85em 0;border-bottom:1px solid var(--cizgi)}th{border-bottom-width:3px}td:first-child{font-weight:700;width:22%}td:nth-child(2){color:var(--soluk);width:34%}
+.adim{padding:0;list-style:none;counter-reset:a}.adim li{counter-increment:a;position:relative;padding:0 0 1.5em 3.4rem}.adim li::before{content:counter(a);position:absolute;left:0;top:-.12em;font:700 2.3rem/1 "Bodoni Moda",Georgia,serif;color:var(--vurgu)}.adim li:last-child{padding-bottom:0}.adim h3{margin-bottom:.25em}
+.dortlu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,40px) clamp(32px,5vw,80px)}.soru{margin-top:clamp(28px,4vw,48px);padding-top:1.4rem;border-top:3px solid #fff}.soru h3{margin-bottom:.5em}.soru p{max-width:46em}
+.kapanis ul{padding-left:1.1em;font-size:1.08rem}.kapanis li+li{margin-top:.6em}.kapanis li::marker{color:var(--vurgu)}
+.kaynak{font-size:.92rem}.kaynak h2{font-size:1.7rem}.kaynak p{max-width:48em}.kaynak ul{padding-left:1.1em;margin-top:1em}.kaynak li+li{margin-top:.5em}
+.gecis{background:var(--koyu);color:#fff;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:26px max(5vw,18px,(100vw - 1195px)/2)}.gecis a{color:#fff;text-decoration:none;padding:8px 0}.gecis a:hover b{text-decoration:underline}.gecis small{display:block;color:var(--onana);font-size:.88rem}.gecis a:last-child{text-align:right;grid-column:2}
+dialog{width:min(760px,calc(100vw - 24px));max-height:min(86vh,860px);padding:0;border:0;background:var(--zemin);color:var(--yazi);overscroll-behavior:contain}dialog::backdrop{background:#000a}
+.dbas{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--ana);color:#fff;padding:10px 12px 10px 22px}.dbas h2{font-size:1.6rem;margin:0}
+.liste{list-style:none;margin:0;padding:8px 22px 22px}.liste li{display:grid;grid-template-columns:2.6rem minmax(0,1fr) auto;gap:4px 8px;align-items:center;min-height:46px;border-bottom:1px solid var(--acik);color:var(--soluk)}.liste a{color:var(--yazi);font-weight:700;padding:10px 0}.liste a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}.liste i{font:700 1.2rem/1 "Bodoni Moda",Georgia,serif}.liste small{font-size:.8rem}
+@media(max-width:900px){.kapak-ic,.acilis-ic,.iki,.uclu{grid-template-columns:minmax(0,1fr)}.kapak-yazi{padding-bottom:0}.kapak{padding-inline:0}.kapak-ic{padding:0}.kapak-yazi{padding-inline:max(5vw,18px)}.sahne{aspect-ratio:7/5}.acilis-ic>div{padding-bottom:0}.acilis svg{max-width:560px}.iki{gap:40px}.yan{max-width:40rem}}
+@media(max-width:680px){.ust{gap:0}.ust b{font-size:1.02rem}.ust button{padding:0 9px}.cift,.kapanis,.olaylar,.dortlu{grid-template-columns:minmax(0,1fr)}.durum{min-height:6.8em}
+.stack thead{display:none}.stack tr{display:block;padding-block:14px;border-bottom:1px solid var(--cizgi)}.stack td{display:block;border:0;padding:3px 0;width:auto!important}.stack td:nth-child(n+2)::before{content:attr(data-l);display:block;font-size:.82rem;font-weight:700;color:var(--vurgu)}}
+@media print{.ust,.bolumler,.ayar{display:none}.ana,.sicak{background:none;color:#000;--yazi:#000;--soluk:#333;--vurgu:#000;--cizgi:#000;--bag:#000;--acik:#eee}.ana .giris,.yer,.sira{color:#000}}
+</style>
+</head>
+<body>
+<div class="ust"><b>Gücün 48 Yasası</b><button id="kucult" aria-label="Yazıyı küçült">A−</button><button id="buyut" aria-label="Yazıyı büyüt">A+</button><button id="listeac" class="dolu">48 yasa</button></div>
+<main>
+<!--MADDELER-->
+</main>
+<dialog id="liste" aria-labelledby="lb"><div class="dbas"><h2 id="lb">48 yasa</h2><button id="listekapat">Kapat</button></div><ol class="liste"><!--LISTE--></ol></dialog>
+<script>
+{
+  const $ = s => document.querySelector(s), kutu = $('#liste'), maddeler = [...document.querySelectorAll('.madde')];
+  document.querySelectorAll('.stack td').forEach(c => { c.dataset.l = c.closest('table').rows[0].cells[c.cellIndex].textContent; });
+  // adresteki #3 gibi bir sayı o yasayı açar; yoksa en son okunan, o da yoksa ilk yasa açılır
+  const ac = no => { const h = maddeler.find(m => m.dataset.no === String(no)) || maddeler[0]; maddeler.forEach(m => { m.hidden = m !== h; }); document.documentElement.dataset.renk = h.dataset.renk; document.querySelectorAll('.liste a').forEach(a => a.dataset.git === h.dataset.no ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); try { localStorage.setItem('g48-yasa', h.dataset.no); } catch {} };
+  let son = ''; try { son = localStorage.getItem('g48-yasa') || ''; } catch {}
+  ac(location.hash.slice(1) || son);
+  try { history.replaceState(null, '', '#' + $('.madde:not([hidden])').dataset.no); } catch {}
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]'); if (!a) return;
+    e.preventDefault();
+    if (a.dataset.git) { ac(a.dataset.git); kutu.close(); scrollTo(0, 0); try { history.pushState(null, '', '#' + a.dataset.git); } catch {} }
+    else document.getElementById(a.getAttribute('href').slice(1))?.scrollIntoView();
+  });
+  // geri tuşu bir önceki okunan yasaya döner
+  addEventListener('popstate', () => { ac(location.hash.slice(1)); scrollTo(0, 0); });
+  $('#listeac').onclick = () => { kutu.showModal(); kutu.querySelector('[aria-current]')?.scrollIntoView({ block: 'center' }); };
+  $('#listekapat').onclick = () => kutu.close();
+  kutu.addEventListener('click', e => { if (e.target === kutu) kutu.close(); });
+  let olcek = 1; try { olcek = +localStorage.getItem('g48-olcek') || 1; } catch {}
+  const boy = y => { olcek = Math.min(1.4, Math.max(.85, Math.round(y * 100) / 100)); document.documentElement.style.setProperty('--olcek', olcek); try { localStorage.setItem('g48-olcek', olcek); } catch {} };
+  boy(olcek); $('#kucult').onclick = () => boy(olcek - .1); $('#buyut').onclick = () => boy(olcek + .1);
+  // okunan bölümü üst şeritte işaretle
+  const goz = new IntersectionObserver(k => k.forEach(x => {
+    if (!x.isIntersecting) return;
+    const bag = document.querySelector(`.bolumler a[href="#${x.target.id}"]`); if (!bag) return;
+    const serit = bag.parentNode; serit.querySelector('[aria-current]')?.removeAttribute('aria-current');
+    bag.setAttribute('aria-current', 'true'); serit.scrollTo({ left: bag.offsetLeft - 40 });
+  }), { rootMargin: '-30% 0px -65% 0px' });
+  document.querySelectorAll('.madde > section[id]').forEach(s => goz.observe(s));
+}
+</script>
+<!--BETIKLER-->
+</body>
+</html>

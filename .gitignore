@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# yazım sürecinin iç notları, yalnız bu bilgisayarda
+kaynak/PLAN.md
+kaynak/YAZIM-REHBERI.md
